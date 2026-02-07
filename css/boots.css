@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    width: 99.37%;
+    min-width: 1010px;
+    min-height: 882px;
+}
+
+.menu-principal {
+    background-color: #8B0300;
+    
+}
+
+
+li {
+    display: inline-block;
+    list-style: none;
+    padding: 10px;
+    height: 42px;
+}
+li img{
+    height: 25px;
+}
+
+
+
+.conteudo-principal{
+    display: inline-block;
+    
+}
+
+header{
+    margin-bottom: 20px;
+}
+
+aside ul{
+    display: inline-block;
+    padding-left:  0px;
+}
+.scroll{
+    overflow: auto;
+    overflow-x: hidden;
+    height: 822px;
+    background: #f1f1f1;
+    border: 0.1px solid #8B0300;
+    min-width: 180px;
+}
+
+footer{
+    width: inherit; 
+    padding-top: 20px;
+    background-color: #8B0300;
+}
+
+
+
+footer ul{
+    display: inline-block;
+}
+
+
+
+
+
+/*aaaaaaaaaaaa*/
+
+
+/* width */         
+::-webkit-scrollbar{ 
+    width: 10px; 
+} 
+
+/* Track */ 
+::-webkit-scrollbar-track { 
+    background: #f1f1f1; 
+} 
+
+/* Handle */ 
+::-webkit-scrollbar-thumb { 
+    background: #8B0300; 
+} 
+
+/* Handle on hover */ 
+::-webkit-scrollbar-thumb:hover { 
+    background: #555; 
+} 
